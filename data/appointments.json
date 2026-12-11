@@ -1,0 +1,65 @@
+[
+  {
+    "appointmentNo": "A-002",
+    "name": "Priya",
+    "mobile": "9123456780",
+    "status": "Completed",
+    "createdAt": "2026-12-11T20:17:43.819Z",
+    "calledAt": "2026-12-11T21:00:40.422Z",
+    "pk": 2
+  },
+  {
+    "appointmentNo": "A-003",
+    "name": "bhanu",
+    "mobile": "8315266164",
+    "status": "Completed",
+    "createdAt": "2026-12-11T20:38:14.063Z",
+    "calledAt": "2026-12-11T20:51:42.879Z",
+    "pk": 3
+  },
+  {
+    "appointmentNo": "A-004",
+    "name": "ravi",
+    "mobile": "9640354510",
+    "status": "Completed",
+    "createdAt": "2026-12-11T20:45:21.582Z",
+    "calledAt": "2026-12-11T20:53:29.645Z",
+    "pk": 4
+  },
+  {
+    "appointmentNo": "A-005",
+    "name": "kaddu",
+    "mobile": "4694699466",
+    "status": "Completed",
+    "createdAt": "2026-12-11T20:51:35.182Z",
+    "calledAt": "2026-12-11T21:16:00.802Z",
+    "pk": 5
+  },
+  {
+    "appointmentNo": "A-006",
+    "name": "31313131",
+    "mobile": "1311345646",
+    "status": "Completed",
+    "createdAt": "2026-12-11T21:02:13.246Z",
+    "calledAt": "2026-12-11T21:16:09.115Z",
+    "pk": 6
+  },
+  {
+    "appointmentNo": "A-006",
+    "name": "rohan",
+    "mobile": "7895623452",
+    "status": "Called",
+    "createdAt": "2026-12-11T21:16:26.462Z",
+    "calledAt": "2026-12-11T21:16:53.061Z",
+    "pk": 7
+  },
+  {
+    "appointmentNo": "A-007",
+    "name": "gaynai",
+    "mobile": "7856612323",
+    "status": "Waiting",
+    "createdAt": "2026-12-11T21:16:37.292Z",
+    "calledAt": null,
+    "pk": 8
+  }
+]

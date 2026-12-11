@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care plus — Main Screen</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- Shared Top Navbar -->
+  <header class="navbar">
+    <a class="brand" href="/display">
+      <span class="brand-logo" aria-hidden="true">+</span>
+      <span>Care plus</span>
+    </a>
+
+    <nav class="nav-tabs" aria-label="Main navigation">
+      <a class="nav-tab active" href="/display">Main screen</a>
+      <a class="nav-tab" href="/doctor">Registration</a>
+    </nav>
+
+    <div></div>
+  </header>
+
+  <main class="display-container">
+    <!-- Large Queue Card Readable From Far Away -->
+    <section class="display-card" aria-live="polite">
+      <p class="display-label">Now Serving</p>
+      <div id="current-token" class="display-token">---</div>
+      <div id="current-name" class="display-name">Waiting for next patient</div>
+      <div id="current-status" class="display-status badge-waiting">Waiting</div>
+    </section>
+
+    <div class="display-controls">
+      <button id="sound-btn" type="button" class="btn btn-secondary">
+        Enable Sound
+      </button>
+      <span id="last-updated" class="muted">Checking queue...</span>
+    </div>
+  </main>
+
+  <script src="/js/display.js" defer></script>
+</body>
+</html>

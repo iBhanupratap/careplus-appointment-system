@@ -1,0 +1,11 @@
+{
+  "columns": [
+    { "field": "pk", "primary": true },
+    { "field": "appointmentNo" },
+    { "field": "name" },
+    { "field": "mobile" },
+    { "field": "status" },
+    { "field": "createdAt" },
+    { "field": "calledAt" }
+  ]
+}

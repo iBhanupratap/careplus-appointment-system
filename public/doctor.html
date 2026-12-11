@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care plus — Registration</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- Shared Top Navbar -->
+  <header class="navbar">
+    <a class="brand" href="/display">
+      <span class="brand-logo" aria-hidden="true">+</span>
+      <span>Care plus</span>
+    </a>
+
+    <nav class="nav-tabs" aria-label="Main navigation">
+      <a class="nav-tab" href="/display">Main screen</a>
+      <a class="nav-tab active" href="/doctor">Registration</a>
+    </nav>
+
+    <div></div>
+  </header>
+
+  <main class="container">
+    <!-- Patient Registration Card -->
+    <section class="card">
+      <h1 class="card-title">Register New Patient</h1>
+
+      <form id="register-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="patient-name">Patient Name</label>
+            <input
+              id="patient-name"
+              type="text"
+              placeholder="e.g. Rahul Sharma"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="patient-mobile">Mobile Number (10 digits)</label>
+            <input
+              id="patient-mobile"
+              type="tel"
+              placeholder="e.g. 9876543210"
+              maxlength="10"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary">Register</button>
+        </div>
+      </form>
+
+      <p id="form-feedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <!-- Appointment Queue Card -->
+    <section class="card">
+      <h2 class="card-title">All Appointments</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th>Patient Name</th>
+              <th>Mobile</th>
+              <th>Status</th>
+              <th>Actions</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody id="appointments-body">
+            <tr>
+              <td colspan="6" class="muted">Loading appointments...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/doctor.js" defer></script>
+</body>
+</html>
