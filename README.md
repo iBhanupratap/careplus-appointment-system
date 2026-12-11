@@ -8,7 +8,7 @@ Live_link-https://careplus-appointment-system.onrender.com
 
 <img width="1875" height="871" alt="image" src="https://github.com/user-attachments/assets/3fd7074e-354f-42f4-b6d9-b26a43d9081e" />
 <img width="1890" height="876" alt="image" src="https://github.com/user-attachments/assets/87d7b247-4042-45bf-ad9f-1aca8cf28a69" />
-<img width="546" height="547" alt="image" src="https://github.com/user-attachments/assets/dd5ec5ec-2624-45d0-8521-2f4e4afa2543" />                              <img width="502" height="90" alt="image" src="https://github.com/user-attachments/assets/765ac3f4-597a-4bc0-a2ef-9a0823551606" />    
+<img width="546" height="547" alt="image" src="https://github.com/user-attachments/assets/dd5ec5ec-2624-45d0-8521-2f4e4afa2543" />                              <img width="502" height="90" alt="image" src="https://github.com/user-attachments/assets/765ac3f4-597a-4bc0-a2ef-9a0823551606" /> ** Click on "Enable sound" **   
 <img width="592" height="82" alt="image" src="https://github.com/user-attachments/assets/e7702c50-eaf5-40aa-8c4c-6a6b6386ecab" />
 
 
