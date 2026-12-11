@@ -1,6 +1,9 @@
 # Care plus — Appointment Registration and Notification System
 A clinic queue web application built with Node.js, plain HTML/CSS/JavaScript, and JSON file storage powered by `@keshavsoft/kschema`.
 Live_link-https://careplus-appointment-system.onrender.com
+<img width="1875" height="871" alt="image" src="https://github.com/user-attachments/assets/3fd7074e-354f-42f4-b6d9-b26a43d9081e" />
+<img width="1890" height="876" alt="image" src="https://github.com/user-attachments/assets/87d7b247-4042-45bf-ad9f-1aca8cf28a69" />
+
 
 
 
